@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oliver Månsson - CV</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .tag {
+      display: inline-block;
+      background: #3498db;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      margin: 3px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Oliver Månsson</h1>
+    <p><strong>Email:</strong> olivermansson15@gmail.com</p>
+    <p><strong>Telefon:</strong> 0760270702</p>
+    <p><strong>Adress:</strong> Aspavägen 11, 26165 Landskrona</p>
+
+    <div class="section">
+      <h2>Profil</h2>
+      <p>Min arbetslivserfarenhet har gjort mig service-minded och gett mig en stark känsla för att hjälpa kunder. Jag är framåt, positiv, driven och socialt kompetent, vilket gör att jag har lätt för att samarbeta med både kollegor och kunder.</p>
+    </div>
+
+    <div class="section">
+      <h2>Arbetslivserfarenhet</h2>
+      <p><strong>Restaurangbiträde - McDonalds</strong> (2019–2020)</p>
+      <p>Städning, kassa, förberedning och servering av mat.</p>
+
+      <p><strong>Städare - Sundsgården Hotell & Konferens</strong> (2021)</p>
+      <p>Städning av hotellrum och allmänna ytor.</p>
+
+      <p><strong>Ställningsbyggare & Stagehand - Hump AB</strong> (2023)</p>
+      <p>Arbete vid festivaler och event.</p>
+
+      <p><strong>Distributör - Bonway</strong> (2023–2024)</p>
+      <p>Utdelning av tidningar och paket nattetid.</p>
+
+      <p><strong>Lagerarbetare - Fotbutiken</strong> (2024)</p>
+      <p>Pack & plock, inventering och lagerhantering.</p>
+    </div>
+
+    <div class="section grid">
+      <div>
+        <h2>Utbildning</h2>
+        <p><strong>Teknikprogrammet - Tycho Braheskolan</strong> (2019–2022)</p>
+        <p>Inriktning: Information & Medieteknik</p>
+
+        <p><strong>Grundskola</strong> (2010–2019)</p>
+        <p>Härslöv & Glumslöv</p>
+      </div>
+
+      <div>
+        <h2>Språk</h2>
+        <div class="tag">Svenska (Modersmål)</div>
+        <div class="tag">Engelska (Flytande)</div>
+
+        <h2>Egna egenskaper</h2>
+        <div class="tag">Strukturerad</div>
+        <div class="tag">Ambitiös</div>
+        <div class="tag">Lagspelare</div>
+        <div class="tag">Kreativ</div>
+        <div class="tag">Dedikerad</div>
+        <div class="tag">Lösningsorienterad</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Intressen</h2>
+      <p>Gym, fotboll, basket, teknik/datorspel och socialt umgänge.</p>
+    </div>
+
+    <div class="section">
+      <h2>Referens</h2>
+      <p>Philip Lexander – 0706781354 – kontakt@fotbutiken.se</p>
+    </div>
+  </div>
+</body>
+</html>
